@@ -1,4 +1,4 @@
-# 📊 Social Media Analysis Project  
+# 📊 Social Media Analytics Project  
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)  
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange)  
